@@ -65,5 +65,10 @@ This will explain every current possible setting.
 - `wifiSSID` - The SSID which the device should connect to.
 - `lightSensorReceivers` - `Array of {site-title}` that decides which webpages that should receive updates from the light sensor - read more about this on the page about the [light sensor](https://github.com/mofus/Kiosker/wiki/Light-Sensor). The `site-title` must match one of the titles from `sites` for the sensor to work.
     - Example: `"lightSensorReceivers": ["ITU"]`
-- `lightSensorDelay` - `int` that sets the update speed from the light sensor. Possible values are 0,1,2,3.
+- `lightSensorDelay` - `int` that sets the update delay speed from the light sensor.
+    - Possible values, that follow the Android [standard](http://developer.android.com/reference/android/hardware/SensorManager.html), are:
+        - `0` - Fastest.
+        - `1` - Game.
+        - `2` - UI.
+        - `3` - normal.
     - Example: `"lightSensorDelay": 3`
