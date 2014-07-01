@@ -63,3 +63,7 @@ This will explain every current possible setting.
     - Example: `"quietHoursStopTime": "07.30"`
 - `manualWifi` - `bool` that decides if the device should manually connect to the provided `wifiSSID`.
 - `wifiSSID` - The SSID which the device should connect to.
+- `lightSensorReceivers` - `Array of {site-title}` that decides which webpages that should receive updates from the light sensor - read more about this on the page about the [light sensor](http://www.google.dk). The `site-title` must match one of the titles from `sites` for the sensor to work.
+    - Example: `"lightSensorReceivers": ["ITU"]`
+- `lightSensorDelay` - `int` that sets the update speed from the light sensor.
+    - Example: `"lightSensorDelay": 3`
