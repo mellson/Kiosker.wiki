@@ -1,6 +1,19 @@
-As seen in the [example JSON settings file](https://github.com/mofus/Kiosker/blob/master/example.json) there are a lot of options to be set on Kiosker.
-This will explain every current possible setting.
+## Multiple and shared settings
+Kiosker is able to share settings across multiple devices as well as having device specific device settings.
 
+It will first download the shared settings which you should make available at the base settings url address.
+Then it will fetch the device specific settings from a url which is composed from the device id and the base settings url.
+
+### Example
+If you provide your base settings at `http://kiosker.com/base.json`
+Then you should set the base url to `http://kiosker.com/`
+A device with a device id `device1` will look for it's device specific settings at `http://kiosker.com/device1.json`
+
+It is important that you name your base settings `base.json` if you want another name you need to reflect that change in `Constants.BASE_SETTINGS`.
+
+[example JSON settings file](https://github.com/mofus/Kiosker/blob/master/example.json)
+
+## Settings
 - `layout` - `int` that decides how many webviews should be on screen.
     - Example: `"layout": 0`
     - Possible layout configs are:
