@@ -2,9 +2,9 @@ Kiosker can send updates from the light sensor to a loaded webpage.
 
 For this to work you have to implement a JavaScript function on your webpage with this signature
 
-> `lightSensorUpdate(value)`
+> `lightSensorUpdate(lux)`
 
-`value` is a float value ranging from 0.0 to 32768.0.
+`lux` is a float value ranging from 0.0 to 32768.0.
 The value is in SI lux units (m/s^2).
 
 It is possible to set the update speed (or delay as it is also called) of the light sensor in the JSON settings for Kiosker.
