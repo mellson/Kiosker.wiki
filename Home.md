@@ -34,3 +34,5 @@ Meaning that the navigation buttons disappear and swiping from the top is disabl
 You can still control the app via an admin settings menu.
 This menu can be password protected and you tap 5 times on the screen to access it.
 A sensible setup for rooting and running Kiosker on a Nexus 7 device can be found in the wiki - [Suggested configuration for Nexus 7 devices](https://github.com/mofus/Kiosker/wiki/Suggested-configuration-for-Nexus-7-devices).
+
+## Sensors
