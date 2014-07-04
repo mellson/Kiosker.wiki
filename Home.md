@@ -36,3 +36,5 @@ This menu can be password protected and you tap 5 times on the screen to access 
 A sensible setup for rooting and running Kiosker on a Nexus 7 device can be found in the wiki - [Suggested configuration for Nexus 7 devices](https://github.com/mofus/Kiosker/wiki/Suggested-configuration-for-Nexus-7-devices).
 
 ## Sensors
+Kiosker provides the option to get updates from some of the sensors in the Nexus 7 device.
+It can provide updates from the [light sensor](https://github.com/mofus/Kiosker/wiki/Light-Sensor) and the [bluetooth sensor](https://github.com/mofus/Kiosker/wiki/Bluetooth-Sensor).
