@@ -76,16 +76,5 @@ It is important that you name your base settings `base.json` if you want another
     - Example: `"quietHoursStopTime": "07.30"`
 - `manualWifi` - `bool` that decides if the device should manually connect to the provided `wifiSSID`.
 - `wifiSSID` - The SSID which the device should connect to.
-- `lightSensorReceivers` - `Array of {site-title}` that decides which webpages that should receive updates from the light sensor - read more about this on the page about the [light sensor](https://github.com/mofus/Kiosker/wiki/Light-Sensor). The `site-title` must match one of the titles from `sites` for the sensor to work.
-    - Example: `"lightSensorReceivers": ["ITU"]`
-- `lightSensorDelay` - `int` that sets the update delay speed from the light sensor.
-    - Possible values, that follow the Android [standard](http://developer.android.com/reference/android/hardware/SensorManager.html), are:
-        - `0` - Fastest.
-        - `1` - Game.
-        - `2` - UI.
-        - `3` - normal.
-    - Example: `"lightSensorDelay": 3`
-- `bluetoothSensorReceivers` - `Array of {site-title}` that decides which webpages that should receive updates from the bluetooth sensor - read more about this on the page about the [bluetooth sensor](https://github.com/mofus/Kiosker/wiki/Bluetooth-Sensor). The `site-title` must match one of the titles from `sites` for the sensor to work.
-    - Example: `"bluetoothSensorReceivers": ["ITU"]`
-- `bluetoothDiscoveryInterval` - `int` that sets the interval in seconds between each bluetooth discovery scan.
-    - Keep this fairly high as the operation is quite demanding on the hardware.
+- `addSensorBridge` - `bool` that decides if the sensorBridge object should be injected into the webpages loaded by Kiosker.
+    - There are two possible sensor outputs, read about the [light sensor](https://github.com/mofus/Kiosker/wiki/Light-Sensor) and the [bluetooth sensor](https://github.com/mofus/Kiosker/wiki/Bluetooth-Sensor).
