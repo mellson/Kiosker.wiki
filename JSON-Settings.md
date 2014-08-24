@@ -4,6 +4,10 @@ Kiosker is able to share settings across multiple devices as well as having devi
 It will first download the shared settings which you should make available at the base settings url address.
 Then it will fetch the device specific settings from a url which is composed from the device id and the base settings url.
 
+### Editor
+Clint Heyer has created a PHP editor for json files, this editor can be used to edit your settings.
+Have a look at the editor [here](https://github.com/ClintH/kiosker-config).
+
 ### Example
 If you provide your base settings at `http://kiosker.com/base.json`
 Then you should set the base url to `http://kiosker.com/`
