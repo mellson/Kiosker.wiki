@@ -15,6 +15,7 @@ To start the discovery call `sensorBridge.startBluetoothDiscovery()`
 The discovery will automatically stop when finished.
 
 It is possible to get the list of paired bluetooth devices from Kiosker - `sensorBridge.getPairedDevices()`
+This function returns a JSON array as a string, use the `JSON.parse()` to create an object from it.
 
 ### Example JavaScript Function
     function bluetoothSensorUpdate(bluetoothDevices, deviceId) {
