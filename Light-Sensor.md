@@ -25,3 +25,5 @@ You can only change the interval when the sensor is stopped.
           document.getElementById("lightsensorId").innerHTML = lux;
           document.getElementById("lightsensorUpdaterId").innerHTML = "updated by " + deviceId;
       }
+
+You can see a demo webpage that uses the sensorBridge [here](https://github.com/mofus/KioskerWebDemo).
